@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `4.9.3` (2026-09-08)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-11-30
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 34,566 · **Forks**: 2,433 · **Open issues**: 8,250 · **Contributors**: 1,090
+- **Stars**: 34,575 · **Forks**: 2,432 · **Open issues**: 8,250 · **Contributors**: 1,090
 
 ## Totals (cumulative)
 
-- **Releases**: 71 · **Merged PRs**: 2251 · **Open PRs**: 78 · **Closed issues**: 7737 · **Open issues**: 513 · **Commits**: 23454
+- **Releases**: 71 · **Merged PRs**: 2251 · **Open PRs**: 78 · **Closed issues**: 7737 · **Open issues**: 513 · **Commits**: 23455
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 7 | 22 | 8 | 9 | 16 |
-| last60d | 2026-09-30 | 0 | 15 | 29 | 20 | 13 | 54 |
-| 90d | 2026-08-31 | 4 | 31 | 31 | 41 | 19 | 144 |
-| last180d | 2026-06-02 | 6 | 44 | 41 | 99 | 37 | 426 |
-| 360d | 2025-12-04 | 15 | 81 | 56 | 310 | 79 | 1240 |
-| last720d | 2024-12-09 | 27 | 305 | 76 | 867 | 146 | 3901 |
+| 30d | 2026-10-31 | 0 | 6 | 22 | 8 | 9 | 17 |
+| last60d | 2026-10-01 | 0 | 15 | 29 | 20 | 13 | 55 |
+| 90d | 2026-09-01 | 4 | 31 | 31 | 39 | 18 | 145 |
+| last180d | 2026-06-03 | 6 | 44 | 41 | 98 | 37 | 427 |
+| 360d | 2025-12-05 | 15 | 81 | 56 | 309 | 79 | 1241 |
+| last720d | 2024-12-10 | 27 | 304 | 76 | 866 | 146 | 3900 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for fish-shell lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:19:41Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:17:13Z._
