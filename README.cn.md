@@ -26,13 +26,13 @@ x install fish-shell
 
 ## OpenSSF Scorecard 评分
 
-总评分: **5.6 / 10**
+总评分: **5.4 / 10**
 
 评分最低的几项:
 
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Code-Review** (3/10) — Found 8/22 approved changesets -- score normalized to 3
 - **Dangerous-Workflow** (-1/10) — no workflows found
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (1/10) — Found 4/30 approved changesets -- score normalized to 1
 
 ## 源代码
 
@@ -48,7 +48,7 @@ x install fish-shell
 
 ## 流行度
 
-- **Star**: 34,588 · **Fork**: 2,434 · **开放 issue**: 8,253 · **贡献者**: 1,090
+- **Star**: 34,606 · **Fork**: 2,437 · **开放 issue**: 8,253 · **贡献者**: 1,090
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install fish-shell
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 6 | 25 | 8 | 10 | 21 |
-| last60d | 2026-10-02 | 0 | 15 | 33 | 22 | 13 | 59 |
-| 90d | 2026-09-02 | 4 | 31 | 35 | 41 | 18 | 149 |
-| last180d | 2026-06-04 | 6 | 44 | 45 | 100 | 38 | 431 |
-| 360d | 2025-12-06 | 15 | 81 | 60 | 311 | 80 | 1245 |
-| last720d | 2024-12-11 | 27 | 303 | 80 | 868 | 147 | 3904 |
+| 30d | 2026-11-02 | 0 | 5 | 25 | 8 | 10 | 21 |
+| last60d | 2026-10-03 | 0 | 15 | 33 | 22 | 13 | 59 |
+| 90d | 2026-09-03 | 4 | 31 | 35 | 40 | 18 | 149 |
+| last180d | 2026-06-05 | 6 | 44 | 45 | 100 | 37 | 431 |
+| 360d | 2025-12-07 | 15 | 81 | 60 | 310 | 80 | 1245 |
+| last720d | 2024-12-12 | 27 | 303 | 80 | 867 | 147 | 3894 |
 
 ## Release 资产
 
@@ -85,4 +85,4 @@ fish-shell 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T16:33:37Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T21:30:36Z._
