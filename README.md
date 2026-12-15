@@ -14,13 +14,13 @@ x install fish-shell
 
 ## Code insight
 
-Total: **181,487** lines of code across **2050** files in the top 5 languages.
+Total: **181,583** lines of code across **2051** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 82,593 | 7,517 | 8,948 | 218 |
-| Fish | 71,056 | 15,727 | 9,851 | 1631 |
-| ReStructuredText | 14,777 | 0 | 6,452 | 145 |
+| Rust | 82,627 | 7,517 | 8,948 | 218 |
+| Fish | 71,111 | 15,732 | 9,854 | 1632 |
+| ReStructuredText | 14,784 | 0 | 6,452 | 145 |
 | Python | 7,552 | 1,121 | 1,348 | 52 |
 | Css | 1,307 | 83 | 251 | 4 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `4.9.3` (2026-09-08)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-15
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 34,744 · **Forks**: 2,450 · **Open issues**: 8,258 · **Contributors**: 1,091
+- **Stars**: 34,666 · **Forks**: 2,449 · **Open issues**: 8,259 · **Contributors**: 1,093
 
 ## Totals (cumulative)
 
-- **Releases**: 71 · **Merged PRs**: 2253 · **Open PRs**: 89 · **Closed issues**: 7741 · **Open issues**: 517 · **Commits**: 23464
+- **Releases**: 71 · **Merged PRs**: 2264 · **Open PRs**: 72 · **Closed issues**: 7747 · **Open issues**: 512 · **Commits**: 23487
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 4 | 28 | 5 | 11 | 13 |
-| last60d | 2026-10-15 | 0 | 13 | 38 | 13 | 17 | 42 |
-| 90d | 2026-09-15 | 0 | 25 | 40 | 24 | 19 | 102 |
-| last180d | 2026-06-17 | 6 | 45 | 50 | 100 | 39 | 383 |
-| 360d | 2025-12-19 | 15 | 76 | 67 | 293 | 84 | 1183 |
-| last720d | 2024-12-24 | 26 | 297 | 87 | 845 | 151 | 3834 |
+| 30d | 2026-11-15 | 0 | 11 | 17 | 9 | 8 | 28 |
+| last60d | 2026-10-16 | 0 | 23 | 25 | 19 | 12 | 61 |
+| 90d | 2026-09-16 | 0 | 34 | 27 | 30 | 14 | 122 |
+| last180d | 2026-06-18 | 6 | 55 | 37 | 106 | 34 | 403 |
+| 360d | 2025-12-20 | 15 | 86 | 54 | 297 | 78 | 1203 |
+| last720d | 2024-12-25 | 26 | 304 | 70 | 849 | 146 | 3856 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for fish-shell lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:07:13Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:48:26Z._
