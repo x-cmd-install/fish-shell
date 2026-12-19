@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 34,673 · **Forks**: 2,450 · **Open issues**: 8,262 · **Contributors**: 1,093
+- **Stars**: 34,679 · **Forks**: 2,450 · **Open issues**: 8,263 · **Contributors**: 1,093
 
 ## Totals (cumulative)
 
-- **Releases**: 71 · **Merged PRs**: 2264 · **Open PRs**: 73 · **Closed issues**: 7748 · **Open issues**: 514 · **Commits**: 23487
+- **Releases**: 71 · **Merged PRs**: 2264 · **Open PRs**: 73 · **Closed issues**: 7750 · **Open issues**: 513 · **Commits**: 23487
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 11 | 16 | 9 | 9 | 28 |
-| last60d | 2026-10-19 | 0 | 23 | 26 | 20 | 14 | 61 |
-| 90d | 2026-09-19 | 0 | 34 | 28 | 31 | 16 | 122 |
-| last180d | 2026-06-21 | 6 | 54 | 38 | 104 | 35 | 403 |
-| 360d | 2025-12-23 | 15 | 85 | 55 | 296 | 79 | 1203 |
-| last720d | 2024-12-28 | 26 | 298 | 71 | 844 | 148 | 3828 |
+| 30d | 2026-11-19 | 0 | 10 | 15 | 9 | 9 | 28 |
+| last60d | 2026-10-20 | 0 | 22 | 26 | 21 | 13 | 61 |
+| 90d | 2026-09-20 | 0 | 33 | 28 | 33 | 15 | 122 |
+| last180d | 2026-06-22 | 6 | 54 | 38 | 106 | 34 | 403 |
+| 360d | 2025-12-24 | 15 | 82 | 55 | 298 | 78 | 1203 |
+| last720d | 2024-12-29 | 26 | 295 | 71 | 843 | 146 | 3821 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for fish-shell lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:14:44Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:10:46Z._
