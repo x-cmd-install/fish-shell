@@ -14,14 +14,14 @@ x install fish-shell
 
 ## 代码洞察
 
-合计: **181,617** 行代码（覆盖前 5 种语言、共 **2051** 个文件）。
+合计: **181,630** 行代码（覆盖前 5 种语言、共 **2051** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 82,651 | 7,512 | 8,951 | 218 |
-| Fish | 71,112 | 15,733 | 9,855 | 1632 |
-| ReStructuredText | 14,785 | 0 | 6,452 | 145 |
-| Python | 7,560 | 1,125 | 1,348 | 52 |
+| Rust | 82,663 | 7,513 | 8,951 | 218 |
+| Fish | 71,091 | 15,728 | 9,845 | 1631 |
+| ReStructuredText | 14,787 | 0 | 6,453 | 145 |
+| Python | 7,587 | 1,130 | 1,355 | 53 |
 | Css | 1,307 | 83 | 251 | 4 |
 
 ## OpenSSF Scorecard 评分
@@ -42,39 +42,39 @@ x install fish-shell
 
 ## 发布
 
-- **最新版本**: `4.9.3` (2026-09-08)
-- **最近提交**: 2026-12-20
+- **最新版本**: `4.10.0` (2026-12-21)
+- **最近提交**: 2026-12-21
 - **Release 含资产**: 6 个
 
 ## 流行度
 
-- **Star**: 34,696 · **Fork**: 2,451 · **开放 issue**: 8,263 · **贡献者**: 1,093
+- **Star**: 34,703 · **Fork**: 2,453 · **开放 issue**: 8,264 · **贡献者**: 1,095
 
 ## 累计统计
 
-- **发布数**: 71 · **已合并 PR**: 2266 · **开放 PR**: 74 · **已关闭 issue**: 7750 · **开放 issue**: 513 · **提交数**: 23494
+- **发布数**: 72 · **已合并 PR**: 2267 · **开放 PR**: 77 · **已关闭 issue**: 7753 · **开放 issue**: 511 · **提交数**: 23510
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 12 | 17 | 8 | 9 | 27 |
-| last60d | 2026-10-22 | 0 | 21 | 26 | 20 | 13 | 62 |
-| 90d | 2026-09-22 | 0 | 33 | 29 | 32 | 14 | 101 |
-| last180d | 2026-06-24 | 6 | 55 | 38 | 104 | 34 | 379 |
-| 360d | 2025-12-26 | 15 | 81 | 56 | 292 | 78 | 1130 |
-| last720d | 2024-12-31 | 26 | 294 | 72 | 835 | 146 | 3788 |
+| 30d | 2026-11-22 | 1 | 13 | 20 | 11 | 7 | 42 |
+| last60d | 2026-10-23 | 1 | 22 | 29 | 23 | 11 | 77 |
+| 90d | 2026-09-23 | 1 | 33 | 32 | 35 | 12 | 116 |
+| last180d | 2026-06-25 | 6 | 56 | 41 | 106 | 32 | 395 |
+| 360d | 2025-12-27 | 16 | 82 | 58 | 294 | 75 | 1146 |
+| last720d | 2025-01-01 | 27 | 293 | 75 | 837 | 144 | 3801 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [fish-4.9.3-linux-aarch64.tar.xz](https://github.com/fish-shell/fish-shell/releases/download/4.9.3/fish-4.9.3-linux-aarch64.tar.xz) | 2.8 MiB | `native/linux/arm64` |
-| [fish-4.9.3-linux-x86_64.tar.xz](https://github.com/fish-shell/fish-shell/releases/download/4.9.3/fish-4.9.3-linux-x86_64.tar.xz) | 3.1 MiB | `native/linux/x64` |
-| [fish-4.9.3.app.zip](https://github.com/fish-shell/fish-shell/releases/download/4.9.3/fish-4.9.3.app.zip) | 16.3 MiB | `other` |
-| [fish-4.9.3.pkg](https://github.com/fish-shell/fish-shell/releases/download/4.9.3/fish-4.9.3.pkg) | 22.8 MiB | `other` |
-| [fish-4.9.3.tar.xz](https://github.com/fish-shell/fish-shell/releases/download/4.9.3/fish-4.9.3.tar.xz) | 2.5 MiB | `other` |
-| [fish-4.9.3.tar.xz.asc](https://github.com/fish-shell/fish-shell/releases/download/4.9.3/fish-4.9.3.tar.xz.asc) | 687 B | `other` |
+| [fish-4.10.0-linux-aarch64.tar.xz](https://github.com/fish-shell/fish-shell/releases/download/4.10.0/fish-4.10.0-linux-aarch64.tar.xz) | 2.8 MiB | `native/linux/arm64` |
+| [fish-4.10.0-linux-x86_64.tar.xz](https://github.com/fish-shell/fish-shell/releases/download/4.10.0/fish-4.10.0-linux-x86_64.tar.xz) | 3.1 MiB | `native/linux/x64` |
+| [fish-4.10.0.app.zip](https://github.com/fish-shell/fish-shell/releases/download/4.10.0/fish-4.10.0.app.zip) | 16.5 MiB | `other` |
+| [fish-4.10.0.pkg](https://github.com/fish-shell/fish-shell/releases/download/4.10.0/fish-4.10.0.pkg) | 23.0 MiB | `other` |
+| [fish-4.10.0.tar.xz](https://github.com/fish-shell/fish-shell/releases/download/4.10.0/fish-4.10.0.tar.xz) | 2.6 MiB | `other` |
+| [fish-4.10.0.tar.xz.asc](https://github.com/fish-shell/fish-shell/releases/download/4.10.0/fish-4.10.0.tar.xz.asc) | 252 B | `other` |
 
 ## 改进这些数据
 
@@ -85,4 +85,4 @@ fish-shell 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T05:25:42Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T06:37:38Z._
