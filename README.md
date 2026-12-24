@@ -14,7 +14,7 @@ x install fish-shell
 
 ## Code insight
 
-Total: **181,630** lines of code across **2051** files in the top 5 languages.
+Total: **181,634** lines of code across **2051** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `4.10.0` (2026-12-21)
-- **Last commit**: 2026-12-21
+- **Last commit**: 2026-12-23
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 34,713 · **Forks**: 2,454 · **Open issues**: 8,265 · **Contributors**: 1,095
+- **Stars**: 34,719 · **Forks**: 2,454 · **Open issues**: 8,266 · **Contributors**: 1,095
 
 ## Totals (cumulative)
 
-- **Releases**: 72 · **Merged PRs**: 2267 · **Open PRs**: 78 · **Closed issues**: 7753 · **Open issues**: 512 · **Commits**: 23510
+- **Releases**: 72 · **Merged PRs**: 2267 · **Open PRs**: 79 · **Closed issues**: 7754 · **Open issues**: 512 · **Commits**: 23512
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 13 | 21 | 11 | 7 | 42 |
-| last60d | 2026-10-24 | 1 | 22 | 30 | 23 | 11 | 77 |
-| 90d | 2026-09-24 | 1 | 33 | 33 | 35 | 13 | 116 |
-| last180d | 2026-06-26 | 6 | 56 | 42 | 104 | 33 | 395 |
-| 360d | 2025-12-28 | 16 | 82 | 59 | 290 | 76 | 1146 |
-| last720d | 2025-01-02 | 27 | 293 | 76 | 837 | 145 | 3781 |
+| 30d | 2026-11-24 | 1 | 12 | 22 | 12 | 7 | 44 |
+| last60d | 2026-10-25 | 1 | 22 | 31 | 24 | 11 | 79 |
+| 90d | 2026-09-25 | 1 | 33 | 34 | 36 | 13 | 118 |
+| last180d | 2026-06-27 | 6 | 56 | 43 | 104 | 33 | 397 |
+| 360d | 2025-12-29 | 14 | 82 | 60 | 285 | 76 | 1148 |
+| last720d | 2025-01-03 | 27 | 293 | 77 | 834 | 144 | 3765 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for fish-shell lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:53:26Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T05:57:22Z._
