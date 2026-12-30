@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2962040,
       "digest": "sha256:9565abfb3c873a542728ff9a2f9748971c9067d67362f4280fa86ae62502c5d6",
-      "download_count": 487,
+      "download_count": 582,
       "created_at": "2026-12-21T16:38:39Z",
       "updated_at": "2026-12-21T16:38:40Z",
       "browser_download_url": "https://github.com/fish-shell/fish-shell/releases/download/4.10.0/fish-4.10.0-linux-aarch64.tar.xz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3256680,
       "digest": "sha256:94536e26ee0edfc849ca6fa51dd43250365d3f26f17340a1d54af1749c8ffae6",
-      "download_count": 3142,
+      "download_count": 4070,
       "created_at": "2026-12-23T07:46:19Z",
       "updated_at": "2026-12-23T07:46:21Z",
       "browser_download_url": "https://github.com/fish-shell/fish-shell/releases/download/4.10.0/fish-4.10.0-linux-x86_64.tar.xz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 17249260,
       "digest": "sha256:4d57140838d1f05701c67bce1282c8dde1fc7d1f6ba5693e9dfe8ac14229ceb1",
-      "download_count": 767,
+      "download_count": 867,
       "created_at": "2026-12-21T16:53:58Z",
       "updated_at": "2026-12-21T16:54:00Z",
       "browser_download_url": "https://github.com/fish-shell/fish-shell/releases/download/4.10.0/fish-4.10.0.app.zip"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 24153347,
       "digest": "sha256:079c9d7b691e316472223af0be9cbb3916aea29d8edba3bdb8fda0f9f51fe21b",
-      "download_count": 1015,
+      "download_count": 1325,
       "created_at": "2026-12-21T16:53:58Z",
       "updated_at": "2026-12-21T16:54:00Z",
       "browser_download_url": "https://github.com/fish-shell/fish-shell/releases/download/4.10.0/fish-4.10.0.pkg"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 2703184,
       "digest": "sha256:bb9e3147840f6160f0e45c495981ae78409e699df1f99df81f93f0b408482e98",
-      "download_count": 1550,
+      "download_count": 2019,
       "created_at": "2026-12-21T16:38:39Z",
       "updated_at": "2026-12-21T16:38:40Z",
       "browser_download_url": "https://github.com/fish-shell/fish-shell/releases/download/4.10.0/fish-4.10.0.tar.xz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 252,
       "digest": "sha256:92834fc3d4e2dd6800a9957c7a7d9295049ca62ad860c60cb6db4bcfc176155d",
-      "download_count": 87,
+      "download_count": 96,
       "created_at": "2026-12-21T16:39:27Z",
       "updated_at": "2026-12-21T16:39:27Z",
       "browser_download_url": "https://github.com/fish-shell/fish-shell/releases/download/4.10.0/fish-4.10.0.tar.xz.asc"
